@@ -1,0 +1,32 @@
+name: simple_note
+description: "the join 네이티브 팀 과제"
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  get: ^4.7.2
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.9.0
+  drift: ^2.28.1
+  path: ^1.9.0
+  sqlite3_flutter_libs: ^0.5.39
+  path_provider: ^2.1.5
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.15
+  freezed: ^3.0.6
+  json_serializable: ^6.9.5
+  drift_dev: ^2.28.0
+flutter:
+  uses-material-design: true
